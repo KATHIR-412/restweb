@@ -1,0 +1,18 @@
+﻿{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>Royal Spice Kitchen - Administration</title><link rel="stylesheet" href="{% static 'style.css' %}"></head>
+<body>
+    <header><h1>ROYAL SPICE KITCHEN</h1><nav><a href="{% url 'home' %}">Home</a><a href="{% url 'menu' %}">Menu</a><a href="{% url 'administration' %}" class="active">Administration</a><a href="{% url 'contact' %}">Contact Us</a></nav></header>
+    <div class="container"><h2 class="section-title">OUR ADMINISTRATION TEAM</h2><div class="grid-3">
+        <div class="card"><img src="{% static 'images/staff1.jpg' %}" alt="Kathir T. K."><h3>KATHIR T. K.</h3><p>Founder &amp; Managing Director</p></div>
+        <div class="card"><img src="{% static 'images/staff2.jpg' %}" alt="Chef Arjun Menon"><h3>Chef Arjun Menon</h3><p>Executive Head Chef</p></div>
+        <div class="card"><img src="{% static 'images/staff3.jpg' %}" alt="Priya Sundaram"><h3>Priya Sundaram</h3><p>General Operations Manager</p></div>
+        <div class="card"><img src="{% static 'images/staff4.jpg' %}" alt="Chef Vikram Rao"><h3>Chef Vikram Rao</h3><p>Senior Sous Chef</p></div>
+        <div class="card"><img src="{% static 'images/staff5.jpg' %}" alt="Meera Nair"><h3>Meera Nair</h3><p>Head Pastry &amp; Dessert Chef</p></div>
+        <div class="card"><img src="{% static 'images/staff6.jpg' %}" alt="Karthik Subramanian"><h3>Karthik Subramanian</h3><p>Guest Relations &amp; Events Lead</p></div>
+    </div></div>
+    <footer><p>&copy; 2026 Royal Spice Kitchen | Designed and Developed by KATHIR T. K.</p></footer>
+</body>
+</html>
+c:\Users\acer\Pictures\Screenshots\administration.png.png
